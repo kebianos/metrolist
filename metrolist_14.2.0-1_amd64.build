@@ -1,0 +1,58 @@
+ dpkg-buildpackage -us -uc -ui -b
+dpkg-buildpackage: información: paquete fuente metrolist
+dpkg-buildpackage: información: versión de las fuentes 14.2.0-1
+dpkg-buildpackage: información: distribución de las fuentes stable
+dpkg-buildpackage: información: fuentes modificadas por Daniel <danny.mg302@gmail.com>
+ dpkg-source --before-build .
+dpkg-buildpackage: información: arquitectura del sistema amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/metrolist/
+   dh_install
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_dwz -a
+dwz: debian/metrolist/opt/metrolist/metrolist-desktop-linux-x64-14.2.0.AppImage: .debug_info section not present
+   dh_strip -a
+   dh_makeshlibs -a
+   dh_shlibdeps -a
+dpkg-shlibdeps: aviso: couldn't parse dynamic symbol definition: no symbols
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   debian/rules override_dh_builddeb
+make[1]: se entra en el directorio '/home/danny/Documentos/proyectos/metrolist/build'
+dh_builddeb -- -Zzstd -z22 --threads-max=4
+dpkg-deb: construyendo el paquete `metrolist' en `../metrolist_14.2.0-1_amd64.deb'.
+make[1]: se sale del directorio '/home/danny/Documentos/proyectos/metrolist/build'
+ dpkg-genbuildinfo --build=binary -O../metrolist_14.2.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../metrolist_14.2.0-1_amd64.changes
+dpkg-genchanges: información: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
+Now running lintian metrolist_14.2.0-1_amd64.changes ...
+E: metrolist: dir-or-file-in-opt [opt/metrolist/]
+E: metrolist: dir-or-file-in-opt [opt/metrolist/metrolist-desktop-linux-x64-14.2.0.AppImage]
+E: metrolist: embedded-library zlib [opt/metrolist/metrolist-desktop-linux-x64-14.2.0.AppImage]
+E: metrolist: malformed-deb-archive second (official) member control.tar.zst not control.tar.(gz|xz)
+E: metrolist: malformed-deb-archive third (official) member data.tar.zst not data.tar.(gz|xz|bz2|lzma)
+W: metrolist: initial-upload-closes-no-bugs [usr/share/doc/metrolist/changelog.Debian.gz:1]
+W: metrolist: maintainer-script-empty [postinst]
+W: metrolist: maintainer-script-ignores-errors [postinst]
+W: metrolist: maintainer-script-ignores-errors [postrm]
+W: metrolist: shared-library-lacks-prerequisites [opt/metrolist/metrolist-desktop-linux-x64-14.2.0.AppImage]
+W: metrolist: unknown-section media
+Finished running lintian.

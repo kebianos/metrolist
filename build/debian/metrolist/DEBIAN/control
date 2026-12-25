@@ -1,0 +1,11 @@
+Package: metrolist
+Version: 14.2.0-1
+Architecture: amd64
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Installed-Size: 953
+Depends: libwebkit2gtk-4.1-0
+Section: media
+Priority: optional
+Homepage: https://metrolist.cc/
+Description: App de streaming Metrolist
+ App de streaming y reproduccion de musica echa por metrolistgroup

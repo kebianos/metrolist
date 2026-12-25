@@ -1,0 +1,12 @@
+#!/bin/bash
+
+USER=$(xdg-user-dir)
+
+case "$1" in
+	remove|purge)
+		rm -rf /opt/metrolist
+		rm -rf /usr/share/applications/metrolist.desktop
+		rm -rf $USER/.config/metrolist
+		rm -rf $USER/.cache/metrolist
+		;;
+esac

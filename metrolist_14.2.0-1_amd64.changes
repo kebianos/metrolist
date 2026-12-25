@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Thu, 24 Dec 2026 19:26:00 -0500
+Source: metrolist
+Binary: metrolist
+Architecture: amd64
+Version: 14.2.0-1
+Distribution: stable
+Urgency: low
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Changed-By: Daniel <danny.mg302@gmail.com>
+Description:
+ metrolist  - App de streaming Metrolist
+Changes:
+ metrolist (14.2.0-1) stable; urgency=low
+ .
+   * Primer pre-empaquetado
+Checksums-Sha1:
+ f4f78ef15c05b3bba1ae2bf913f7493637f8c9a5 4964 metrolist_14.2.0-1_amd64.buildinfo
+ c6ea9d481f1c568a3d792e974234766608e975ea 450034 metrolist_14.2.0-1_amd64.deb
+Checksums-Sha256:
+ 8216870432132a9e3fa54800776154a2d2f3a367e17c783ec6b6ded5555f479f 4964 metrolist_14.2.0-1_amd64.buildinfo
+ 2d6d8896f6094bb9a94414d52f974af401cd17c307441e96e16fa11501630ef3 450034 metrolist_14.2.0-1_amd64.deb
+Files:
+ 268a35c87544967f4ce4be4358e75644 4964 media optional metrolist_14.2.0-1_amd64.buildinfo
+ 9d5f4b477aaaabbb929aab9aafcbcc80 450034 media optional metrolist_14.2.0-1_amd64.deb

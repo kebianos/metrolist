@@ -1,0 +1,14 @@
+Source: metrolist
+Section: media
+Priority: optional
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://metrolist.cc/
+
+Package: metrolist
+Architecture: amd64
+Depends: ${misc:Depends}, libwebkit2gtk-4.1-0
+Description: App de streaming Metrolist
+ App de streaming y reproduccion de musica echa por metrolistgroup

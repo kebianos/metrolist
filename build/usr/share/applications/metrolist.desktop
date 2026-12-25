@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Metrolist
+GenericName=Music player
+Comment=Stream app for music
+Exec=/opt/metrolist/metrolist-desktop-linux-x64-14.2.0.AppImage
+Icon=metrolist
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupNotify=true
